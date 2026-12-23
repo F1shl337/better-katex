@@ -1,0 +1,25 @@
+{
+  "name": "better-katex",
+  "version": "1.1.1",
+  "license": "MIT",
+  "type": "module",
+  "description": "Lag-free, theme-adaptive inline math cards and Formula Typography Studio for Google Antigravity.",
+  "scripts": {
+    "build:ui": "vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "install:local": "powershell -ExecutionPolicy Bypass -File scripts/install-local.ps1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "latest",
+    "esbuild": "^0.25.0",
+    "katex": "^0.16.21",
+    "mathjax-full": "^3.2.2",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}
