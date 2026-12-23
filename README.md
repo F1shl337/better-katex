@@ -3,8 +3,22 @@
   <h1>Better KaTeX</h1>
   <p><strong>Google Antigravity 流畅、美观、主题自适应的数学公式渲染插件</strong></p>
   <p>告别长数学对话卡顿 · MathJax SVG / KaTeX / 纯文本三模式 · Formula Typography Studio · 一键本地导出</p>
-  <p><strong>简体中文</strong> | <a href="README_EN.md">English</a></p>
+  <p><strong>简体中文</strong> | <a href="README_EN.md">English</a> · <a href="https://github.com/F1sh1337/better-katex/releases">Releases 下载</a></p>
 </div>
+
+---
+
+## 界面预览
+
+### 1. 对话内嵌数学小窗（零主聊天流卡顿）
+<p align="center">
+  <img src="docs/images/inline-card-preview.png" alt="Better KaTeX 对话内嵌数学小窗预览" width="100%" />
+</p>
+
+### 2. Formula Typography Studio 设置工作台
+<p align="center">
+  <img src="docs/images/studio-preview.png" alt="Better KaTeX Studio 设置面板预览" width="100%" />
+</p>
 
 ---
 
@@ -31,22 +45,26 @@
 
 ## 安装方式
 
-> 环境要求：Google Antigravity 桌面端 + Node.js `>= 20`（从 Releases 下载预构建 ZIP 时无需 `npm install`，仅运行安装脚本即可）。
+> 环境要求：Google Antigravity 桌面端 + Node.js `>= 20`（从 [Releases](https://github.com/F1sh1337/better-katex/releases) 下载预构建 ZIP 时无需 `npm install`，解压后直接运行安装脚本即可）。
 
-### 方式一：发给 Antigravity 自动安装
-下载或克隆本仓库后，直接把下面这句话发给 Antigravity：
+### 方式一：发给 Antigravity 自动安装（推荐）
+直接把下面这段话发给 Antigravity：
 
-> 请帮我安装本目录下的 Better KaTeX 插件：运行 `./install.ps1`（macOS/Linux 运行 `sh ./install.sh`），安装完成后提醒我刷新或重启 Antigravity。
+> 请帮我安装 Better KaTeX 插件：https://github.com/F1sh1337/better-katex 。下载或克隆仓库后运行 `./install.ps1`（macOS/Linux 运行 `sh ./install.sh`），安装完成后核对结果并提醒我刷新或重启 Antigravity。
 
 ### 方式二：命令行安装
 
 **Windows (PowerShell)**：
 ```powershell
+git clone https://github.com/F1sh1337/better-katex.git
+cd better-katex
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
 **macOS / Linux**：
 ```sh
+git clone https://github.com/F1sh1337/better-katex.git
+cd better-katex
 sh ./install.sh
 ```
 
