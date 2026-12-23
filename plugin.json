@@ -4,11 +4,11 @@
   "version": "1.1.1",
   "description": "Lag-free, theme-adaptive inline math cards and Formula Typography Studio for Antigravity with MathJax SVG, KaTeX, Unicode plain text, and local export.",
   "author": {
-    "name": "F1sh1337",
-    "url": "https://github.com/F1sh1337"
+    "name": "F1shl337",
+    "url": "https://github.com/F1shl337"
   },
-  "homepage": "https://github.com/F1sh1337/better-katex",
-  "repository": "https://github.com/F1sh1337/better-katex",
+  "homepage": "https://github.com/F1shl337/better-katex",
+  "repository": "https://github.com/F1shl337/better-katex",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Solve these 3 calculus integration problems with detailed steps in Better KaTeX",

@@ -3,7 +3,7 @@
   <h1>Better KaTeX</h1>
   <p><strong>Lag-free, theme-adaptive math rendering plugin for Google Antigravity</strong></p>
   <p>Zero Chat Lag · MathJax SVG / KaTeX / Plain Unicode · Formula Typography Studio · One-Click Export</p>
-  <p><a href="README.md">简体中文</a> | <strong>English</strong> · <a href="https://github.com/F1sh1337/better-katex/releases">Releases</a></p>
+  <p><a href="README.md">简体中文</a> | <strong>English</strong> · <a href="https://github.com/F1shl337/better-katex/releases">Releases</a></p>
 </div>
 
 ---
@@ -45,18 +45,18 @@ Long mathematical proofs and multi-problem solutions in Antigravity can accumula
 
 ## Installation
 
-> Requirements: Google Antigravity Desktop + Node.js `>= 20` (or download a prebuilt ZIP from [Releases](https://github.com/F1sh1337/better-katex/releases) to skip `npm install`).
+> Requirements: Google Antigravity Desktop + Node.js `>= 20` (or download a prebuilt ZIP from [Releases](https://github.com/F1shl337/better-katex/releases) to skip `npm install`).
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/F1sh1337/better-katex.git
+git clone https://github.com/F1shl337/better-katex.git
 cd better-katex
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
 ### macOS / Linux
 ```sh
-git clone https://github.com/F1sh1337/better-katex.git
+git clone https://github.com/F1shl337/better-katex.git
 cd better-katex
 sh ./install.sh
 ```
